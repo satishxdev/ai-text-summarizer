@@ -1,6 +1,3 @@
-# ai-text-summarizer
-AI Text Summarizer using Google Gemini API
-
 # 🚀 AI Text Summarizer
 
 This is a simple AI-powered web application that summarizes long text into short summaries using Google Gemini API.
