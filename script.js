@@ -3,7 +3,7 @@ async function generateSummary() {
     const text = document.getElementById("inputText").value;
     const output = document.getElementById("output");
 
-    const API_KEY = "AIzaSyChGZ7H1DO9V5fRI24VtaFTUlPEArilhB8";
+    const API_KEY = "AIzaSy*********************pate you api key";
 
     try {
         const response = await fetch(
@@ -37,4 +37,5 @@ async function generateSummary() {
         console.error(error);
         output.innerText = "Something went wrong!";
     }
+
 }
